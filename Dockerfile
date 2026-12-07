@@ -33,7 +33,7 @@ RUN touch sealbox-server/src/main.rs sealbox-server/src/lib.rs sealbox-cli/src/m
     cargo build --release
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Litestream supervises the server: `replicate -exec` runs both as one process tree, so the image
 # needs no init system, and the server cannot be running while replication is not.
